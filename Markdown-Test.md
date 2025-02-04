@@ -1,15 +1,15 @@
 
 hello
+
 **hello**
+
 *hello*
+
 ~~hello~~
-==hello==
 
 `function(foo a)`
 
 $\sqrt{3x-1}+(1+x)^2$
-
-%% comment %%
 
 - a
 - b
