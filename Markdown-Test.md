@@ -22,7 +22,10 @@ $\sqrt{3x-1}+(1+x)^2$
 - [ ] to do 1
 - [x] to do 2
 
-> to be or not to be
+> "to be or not to be"
+
+> outer quote
+>> inner quote
 
 # Heading 1
 ## Heading 2
@@ -77,9 +80,6 @@ classDiagram
 
 ---
 
-
-> [!NOTE] My Title
-> My Contents
 
 | 1   | 2   |
 | --- | --- |
